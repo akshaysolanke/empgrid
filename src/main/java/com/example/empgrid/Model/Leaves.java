@@ -12,6 +12,7 @@ public class Leaves {
     private String startdt;
     private String enddt;
     private String resone;
+    private String Status="Pending";
 
     public String getLid() {
         return lid;
@@ -53,6 +54,14 @@ public class Leaves {
         this.resone = resone;
     }
 
+    public String getStatus() {
+        return Status;
+    }
+
+    public void setStatus(String status) {
+        Status = status;
+    }
+
     @Override
     public String toString() {
         return "Leaves{" +
@@ -61,6 +70,7 @@ public class Leaves {
                 ", startdt='" + startdt + '\'' +
                 ", enddt='" + enddt + '\'' +
                 ", resone='" + resone + '\'' +
+                ", Status='" + Status + '\'' +
                 '}';
     }
 }

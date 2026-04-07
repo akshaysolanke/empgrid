@@ -10,4 +10,8 @@ public interface userService {
     public User saveuserdata(User u1);
 
     public Leaves applyleave(Leaves l1);
+
+    public void confirmleave(String date);
+
+    public void rejectleave(String date);
 }

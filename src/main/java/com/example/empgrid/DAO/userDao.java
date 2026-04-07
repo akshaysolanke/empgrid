@@ -26,4 +26,20 @@ public class userDao implements userService {
     public Leaves applyleave(Leaves l1) {
        return lr.save(l1);
     }
+
+    @Override
+    public void confirmleave(String date) {
+
+        Leaves l1=lr.findByStartdt(date);
+        l1.setStatus("confirmed");
+        lr.save(l1);
+    }
+
+    @Override
+    public void rejectleave(String date) {
+
+       Leaves l1= lr.findByStartdt(date);
+       l1.setStatus("Rejected");
+       lr.save(l1);
+    }
 }
